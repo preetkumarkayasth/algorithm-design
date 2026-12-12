@@ -51,4 +51,4 @@ Both parts are labelled "assignment 2" in their own files (the PDF says "Algorit
 ```
 
 ---
-*Author: Preetkumar Kayasth · BSc Computer Science coursework*
+*Author: Preetkumar Kayasth*
