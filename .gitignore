@@ -1,0 +1,48 @@
+# --- OS / editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# --- Office temp / lock files ---
+~$*
+*.tmp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+*.egg-info/
+
+# --- C build output ---
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# compiled binaries (no extension) of the C program
+MST-Kruskal/mst_kruskal
+
+# --- Additional public-repository safety ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials
+secrets/
+.aws/
+.DS_Store
+Thumbs.db

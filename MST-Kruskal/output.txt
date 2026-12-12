@@ -1,0 +1,11 @@
+Minimum cost: 34
+Connections to establish:
+4-7
+2-3
+0-4
+6-9
+0-1
+5-8
+2-6
+7-8
+1-2
